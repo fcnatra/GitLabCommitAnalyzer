@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GitLabCommitAnalyzer.Tests/GitLabCommitAnalyzer.Tests.csproj" />
+  <Project Path="GitLabCommitAnalyzer/GitLabCommitAnalyzer.csproj" />
+</Solution>
